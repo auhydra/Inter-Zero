@@ -1,4 +1,10 @@
+<div align="center">
+  
 # INTER ZERO
+
+<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/c3a1c3c4-d990-4747-b802-91c6154f59ee" />
+
+---
 
 **Project name:** INTER ZERO
 
@@ -145,3 +151,6 @@ login(token);
 - This project is intended for educational purposes only.
 - Use it responsibly and legally.
 - The stealer module is Windows-only and depends on a Windows environment for token extraction.
+- 
+
+</div>
